@@ -19,4 +19,4 @@ conda activate Travel
 pip install -r requirements.txt
 '''
 
-postgresql://harsha:ERPnaaLQOK0kl2OhbNRcu99XWRrlS0w2@dpg-dc9d3p97lnhs73dkke40-a.oregon-postgres.render.com/agentmemory_duf2
+DATABASE_URL=<YOUR_DATABASE_URL>
